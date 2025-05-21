@@ -1,0 +1,3 @@
+2025-05-20 23:33:19.738 -03:00 [INF] This log is from the global Log class
+2025-05-20 23:33:33.916 -03:00 [INF] This log is from the global Log class
+2025-05-20 23:35:36.065 -03:00 [INF] The log is working!

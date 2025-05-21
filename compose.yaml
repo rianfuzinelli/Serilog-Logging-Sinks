@@ -1,0 +1,6 @@
+﻿services:
+  loggingapi:
+    image: loggingapi
+    build:
+      context: .
+      dockerfile: LoggingApi/Dockerfile
