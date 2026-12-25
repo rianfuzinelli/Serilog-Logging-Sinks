@@ -4,7 +4,7 @@ A small .NET 8 API for studying structured logging with Serilog and its sinks.
 
 ## Sinks
 
-`LoggerConfiguration` defines three destinations:
+Everything written through the standard `ILogger` goes to three destinations:
 
 | Sink | Destination |
 |---|---|
@@ -12,8 +12,7 @@ A small .NET 8 API for studying structured logging with Serilog and its sinks.
 | File | `log.txt`, with one file per day |
 | Seq | `http://localhost:5341` |
 
-This configuration is not connected to the application startup yet, so the test endpoint still writes through the
-default .NET logger.
+Seq is optional. Without it, the console and file sinks work as usual.
 
 ## Running locally
 

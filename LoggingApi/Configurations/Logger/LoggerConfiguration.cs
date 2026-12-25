@@ -13,5 +13,7 @@ public static class LoggerConfiguration
                 rollingInterval: RollingInterval.Day)
             .WriteTo.Seq("http://localhost:5341")
             .CreateLogger();
+
+        services.AddSerilog();
     }
 }
